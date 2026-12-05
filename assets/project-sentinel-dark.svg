@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><defs><style>.fg{fill:#E6EDF3}.muted{fill:#8B949E}.accent{fill:#00BFFF}.rule{stroke:#30363D}.accentline{stroke:#00BFFF}.arch{fill:#1793D1}.rail{fill:#30363D}.gold{fill:#F5C542}.silver{fill:#C0C7D0}.bronze{fill:#E0955A}</style></defs>
+<text x="0" y="32" font-size="18" font-weight="700" class="fg">Sentinel</text>
+<text x="250" y="32" font-size="14" class="muted">provenance-aware agent defence</text>
+<text x="898" y="32" font-size="13" text-anchor="end" class="accent">top 10 · IndabaX 2026</text>
+<line x1="0" y1="55.5" x2="900" y2="55.5" class="rule" stroke-width="1"/>
+</svg>

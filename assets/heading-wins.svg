@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><defs><style>.fg{fill:#1F2328}.muted{fill:#656D76}.accent{fill:#0A8FC2}.rule{stroke:#D0D7DE}.accentline{stroke:#0A8FC2}.arch{fill:#1793D1}.rail{fill:#D0D7DE}.gold{fill:#9A6700}.silver{fill:#6E7781}.bronze{fill:#A0562B}</style></defs>
+<text x="0" y="34" font-size="22" font-weight="700" class="accent">//</text>
+<text x="40" y="34" font-size="22" font-weight="700" class="fg">wins</text>
+<line x1="109" y1="29" x2="900" y2="29" class="rule" stroke-width="1"/>
+</svg>

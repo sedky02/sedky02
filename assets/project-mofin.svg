@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><defs><style>.fg{fill:#1F2328}.muted{fill:#656D76}.accent{fill:#0A8FC2}.rule{stroke:#D0D7DE}.accentline{stroke:#0A8FC2}.arch{fill:#1793D1}.rail{fill:#D0D7DE}.gold{fill:#9A6700}.silver{fill:#6E7781}.bronze{fill:#A0562B}</style></defs>
+<text x="0" y="32" font-size="18" font-weight="700" class="fg">MoFin</text>
+<text x="250" y="32" font-size="14" class="muted">finance by sentence, over MCP</text>
+<text x="898" y="32" font-size="13" text-anchor="end" class="accent">NestJS · Next.js · Expo</text>
+<line x1="0" y1="55.5" x2="900" y2="55.5" class="rule" stroke-width="1"/>
+</svg>
