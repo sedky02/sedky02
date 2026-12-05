@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><defs><style>.fg{fill:#1F2328}.muted{fill:#656D76}.accent{fill:#0A8FC2}.rule{stroke:#D0D7DE}.accentline{stroke:#0A8FC2}.arch{fill:#1793D1}.rail{fill:#D0D7DE}.gold{fill:#9A6700}.silver{fill:#6E7781}.bronze{fill:#A0562B}</style></defs>
-<text x="0" y="34" font-size="22" font-weight="700" class="accent">//</text>
-<text x="40" y="34" font-size="22" font-weight="700" class="fg">wins</text>
-<line x1="109" y1="29" x2="900" y2="29" class="rule" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="64" viewBox="0 0 760 64" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><defs><style>.fg{fill:#1F2328}.muted{fill:#57606A}.accent{fill:#0A6FA0}.rule{stroke:#D0D7DE}.rail{fill:#C4CCD4}.gold{fill:#8A5A00}.silver{fill:#57606A}.bronze{fill:#93481F}.arch{fill:#1793D1}.tbg{fill:#F6F8FA}.tbar{fill:#EAEEF2}.tline{stroke:#D0D7DE}.ttext{fill:#1F2328}.tmuted{fill:#57606A}.tprompt{fill:#1A7F37}.taccent{fill:#0A6FA0}.iconline{stroke:#0A6FA0}</style></defs>
+<text x="0" y="42" font-size="22" font-weight="700" class="accent">//</text>
+<text x="36" y="42" font-size="22" font-weight="700" class="fg">wins</text>
+<line x1="105" y1="36.5" x2="760" y2="36.5" class="rule" stroke-width="1"/>
 </svg>

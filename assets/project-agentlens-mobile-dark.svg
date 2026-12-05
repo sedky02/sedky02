@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="64" viewBox="0 0 360 64" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><defs><style>.fg{fill:#E6EDF3}.muted{fill:#9DA7B3}.accent{fill:#00BFFF}.rule{stroke:#30363D}.rail{fill:#3B434C}.gold{fill:#F5C542}.silver{fill:#C0C7D0}.bronze{fill:#E0955A}.arch{fill:#1793D1}.tbg{fill:#0D1117}.tbar{fill:#161B22}.tline{stroke:#30363D}.ttext{fill:#E6EDF3}.tmuted{fill:#9DA7B3}.tprompt{fill:#00E5A0}.taccent{fill:#00BFFF}.iconline{stroke:#00BFFF}</style></defs>
+<text x="0" y="26" font-size="18" font-weight="700" class="fg">AgentLens</text>
+<text x="358" y="26" font-size="11" text-anchor="end" class="accent">hackathon project</text>
+<text x="0" y="48" font-size="13" class="muted">finds agent runs that fail quietly</text>
+<line x1="0" y1="63.5" x2="360" y2="63.5" class="rule" stroke-width="1"/>
+</svg>

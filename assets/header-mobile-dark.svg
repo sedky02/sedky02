@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="106" viewBox="0 0 360 106" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><defs><style>.fg{fill:#E6EDF3}.muted{fill:#9DA7B3}.accent{fill:#00BFFF}.rule{stroke:#30363D}.rail{fill:#3B434C}.gold{fill:#F5C542}.silver{fill:#C0C7D0}.bronze{fill:#E0955A}.arch{fill:#1793D1}.tbg{fill:#0D1117}.tbar{fill:#161B22}.tline{stroke:#30363D}.ttext{fill:#E6EDF3}.tmuted{fill:#9DA7B3}.tprompt{fill:#00E5A0}.taccent{fill:#00BFFF}.iconline{stroke:#00BFFF}</style></defs>
+<text x="0" y="50" font-family="ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="-1.5" class="fg">Aymen Sedki</text>
+<text x="0" y="88" font-size="15" class="accent">&gt;</text>
+<clipPath id="subtitle"><rect x="18.0" y="73" height="22.5" width="0"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0" calcMode="discrete" begin="0.6s" dur="2.2s" fill="freeze"/></rect></clipPath><text x="18.0" y="88" font-size="15" class="muted" clip-path="url(#subtitle)" xml:space="preserve">full-stack &amp; ai engineer</text>
+<rect y="91" width="9.0" height="3" class="accent" x="18.0">
+  <animate attributeName="x" values="18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0;225.0;234.0" calcMode="discrete" begin="0.6s" dur="2.2s" fill="freeze"/>
+  <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+</rect>
+</svg>
