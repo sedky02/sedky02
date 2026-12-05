@@ -5,7 +5,7 @@
 <a href="https://www.linkedin.com/in/aymen-sedki-79ba1820b/"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="44"/></a>
 <a href="mailto:sedkiaymen02@gmail.com"><img src="assets/link-email.svg" alt="email" height="44"/></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about.svg" alt="whoami: Aymen Sedki, co-founder and CTO at DreamWay Consulting, software engineering student at ISSAT Sousse, technical lead at GDGC ISSATSo, open to work" width="560"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about.svg" alt="whoami: Aymen Sedki, co-founder and CTO at DreamWay Consulting, technical lead at GDGC ISSATSo" width="560"/></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-path-dark.svg"><img src="assets/heading-path.svg" alt="path" width="560"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-dark.svg"><img src="assets/path.svg" alt="DreamWay Consulting since Nov 2026, Ryovo, Leafine, Freelance" width="560"/></picture>
