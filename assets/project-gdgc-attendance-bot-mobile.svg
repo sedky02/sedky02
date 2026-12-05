@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="64" viewBox="0 0 360 64" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><defs><style>.fg{fill:#1F2328}.muted{fill:#57606A}.accent{fill:#0A6FA0}.rule{stroke:#D0D7DE}.rail{fill:#C4CCD4}.gold{fill:#8A5A00}.silver{fill:#57606A}.bronze{fill:#93481F}.arch{fill:#1793D1}.tbg{fill:#F6F8FA}.tbar{fill:#EAEEF2}.tline{stroke:#D0D7DE}.ttext{fill:#1F2328}.tmuted{fill:#57606A}.tprompt{fill:#1A7F37}.taccent{fill:#0A6FA0}.iconline{stroke:#0A6FA0}</style></defs>
-<text x="0" y="26" font-size="18" font-weight="700" class="fg">GDGC Attendance Bot</text>
-<text x="358" y="26" font-size="11" text-anchor="end" class="accent">TypeScript · Discord</text>
-<text x="0" y="48" font-size="13" class="muted">discord bot + dashboard for meetings</text>
-<line x1="0" y1="63.5" x2="360" y2="63.5" class="rule" stroke-width="1"/>
-</svg>

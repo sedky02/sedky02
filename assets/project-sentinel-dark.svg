@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="72" viewBox="0 0 760 72" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><defs><style>.fg{fill:#E6EDF3}.muted{fill:#9DA7B3}.accent{fill:#00BFFF}.rule{stroke:#30363D}.rail{fill:#3B434C}.gold{fill:#F5C542}.silver{fill:#C0C7D0}.bronze{fill:#E0955A}.arch{fill:#1793D1}.tbg{fill:#0D1117}.tbar{fill:#161B22}.tline{stroke:#30363D}.ttext{fill:#E6EDF3}.tmuted{fill:#9DA7B3}.tprompt{fill:#00E5A0}.taccent{fill:#00BFFF}.iconline{stroke:#00BFFF}</style></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="72" viewBox="0 0 560 72" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><defs><style>.fg{fill:#E6EDF3}.muted{fill:#9DA7B3}.accent{fill:#00BFFF}.rule{stroke:#30363D}.rail{fill:#3B434C}.gold{fill:#F5C542}.silver{fill:#C0C7D0}.bronze{fill:#E0955A}.arch{fill:#1793D1}.tbg{fill:#0D1117}.tbar{fill:#161B22}.tline{stroke:#30363D}.ttext{fill:#E6EDF3}.tmuted{fill:#9DA7B3}.tprompt{fill:#00E5A0}.taccent{fill:#00BFFF}.iconline{stroke:#00BFFF}</style></defs>
 <text x="0" y="30" font-size="20" font-weight="700" class="fg">Sentinel</text>
-<text x="758" y="30" font-size="13" text-anchor="end" class="accent">top 10 · IndabaX 2026</text>
+<text x="558" y="30" font-size="13" text-anchor="end" class="accent">top 10 · IndabaX 2026</text>
 <text x="0" y="54" font-size="15" class="muted">provenance-aware agent defence</text>
-<line x1="0" y1="71.5" x2="760" y2="71.5" class="rule" stroke-width="1"/>
+<line x1="0" y1="71.5" x2="560" y2="71.5" class="rule" stroke-width="1"/>
 </svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="72" viewBox="0 0 760 72" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><defs><style>.fg{fill:#1F2328}.muted{fill:#57606A}.accent{fill:#0A6FA0}.rule{stroke:#D0D7DE}.rail{fill:#C4CCD4}.gold{fill:#8A5A00}.silver{fill:#57606A}.bronze{fill:#93481F}.arch{fill:#1793D1}.tbg{fill:#F6F8FA}.tbar{fill:#EAEEF2}.tline{stroke:#D0D7DE}.ttext{fill:#1F2328}.tmuted{fill:#57606A}.tprompt{fill:#1A7F37}.taccent{fill:#0A6FA0}.iconline{stroke:#0A6FA0}</style></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="72" viewBox="0 0 560 72" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><defs><style>.fg{fill:#1F2328}.muted{fill:#57606A}.accent{fill:#0A6FA0}.rule{stroke:#D0D7DE}.rail{fill:#C4CCD4}.gold{fill:#8A5A00}.silver{fill:#57606A}.bronze{fill:#93481F}.arch{fill:#1793D1}.tbg{fill:#F6F8FA}.tbar{fill:#EAEEF2}.tline{stroke:#D0D7DE}.ttext{fill:#1F2328}.tmuted{fill:#57606A}.tprompt{fill:#1A7F37}.taccent{fill:#0A6FA0}.iconline{stroke:#0A6FA0}</style></defs>
 <text x="0" y="30" font-size="20" font-weight="700" class="fg">GDGC Attendance Bot</text>
-<text x="758" y="30" font-size="13" text-anchor="end" class="accent">TypeScript · Discord</text>
+<text x="558" y="30" font-size="13" text-anchor="end" class="accent">TypeScript · Discord</text>
 <text x="0" y="54" font-size="15" class="muted">discord bot + dashboard for meetings</text>
-<line x1="0" y1="71.5" x2="760" y2="71.5" class="rule" stroke-width="1"/>
+<line x1="0" y1="71.5" x2="560" y2="71.5" class="rule" stroke-width="1"/>
 </svg>
